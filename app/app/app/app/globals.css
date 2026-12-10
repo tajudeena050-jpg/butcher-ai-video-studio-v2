@@ -1,0 +1,24 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #080808;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+main {
+  min-height: 100vh;
+}
+
+textarea {
+  font: inherit;
+  outline: none;
+}
+
+textarea:focus {
+  border-color: #ff2020;
+  box-shadow: 0 0 12px #ff202055;
+}
